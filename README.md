@@ -146,3 +146,16 @@ Help Options:
   -h, --help        Show this help message
 ```
 
+## Install
+
+Please download from release page.
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify acme-ddns_linux_amd64.zip --repo kazeburo/acme-ddns
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
